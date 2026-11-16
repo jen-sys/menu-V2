@@ -30,7 +30,7 @@ export default function AdminDashboard() {
       </div>
       <section className="mt-6 rounded-2xl bg-white p-5 shadow-soft"><h2 className="text-2xl text-burgundy">Penjualan 7 hari</h2>
         <div className="mt-4 h-64"><ResponsiveContainer><BarChart data={d.chart}><CartesianGrid strokeDasharray="3 3" stroke="#E8D5B7" /><XAxis dataKey="hari" /><YAxis width={70} tickFormatter={(v: number) => `${v / 1000}k`} />
-          <Tooltip formatter={(v: number) => rupiah(v)} /><Bar dataKey="revenue" fill="#6B1D2A" radius={[6, 6, 0, 0]} /></BarChart></ResponsiveContainer></div></section>
+          <Tooltip formatter={(v) => rupiah(Number(v))} /><Bar dataKey="revenue" fill="#6B1D2A" radius={[6, 6, 0, 0]} /></BarChart></ResponsiveContainer></div></section>
       <div className="mt-6"><OrderTable /></div>
     </AdminLayout>
   )

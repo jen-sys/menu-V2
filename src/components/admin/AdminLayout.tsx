@@ -19,7 +19,7 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
   useEffect(() => { // audio + toast pesanan baru
     if (!ok) return
     orders.forEach((o) => {
-      if (o.status === 'menunggu' && !seen.current.has(o.id)) { seen.current.add(o.id); playPaymentSound(); toast.success(`Pesanan baru ${o.number} dari ${o.name}`, { duration: 6000 }) }
+      if (o.status === 'menunggu' && !seen.current.has(o.id) && Date.now() - (o.paidAt ?? 0) < 60_000) { seen.current.add(o.id); playPaymentSound(); toast.success(`Pesanan baru ${o.number} dari ${o.name}`, { duration: 6000 }) }
     })
   }, [orders, ok])
   if (!ok) return (
