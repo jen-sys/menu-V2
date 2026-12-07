@@ -19,4 +19,4 @@ export const useLogs = create<S>()(persist((set) => ({
   update: (number, status) => set((s) => ({ logs: s.logs.map((l) => l.number === number ? { ...l, status } : l) })),
   reset: () => set({ logs: [meta('Semua logs direset oleh admin')] }),
   setLimit: (limit) => set({ limit })
-}), { name: 'restoku-logs' }))
+}), { name: 'DapurOnline-logs' }))

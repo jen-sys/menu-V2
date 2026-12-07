@@ -29,4 +29,4 @@ export const useOrders = create<S>()(persist((set, get) => ({
   },
   setStatus: (id, status) => { const o = get().orders.find((x) => x.id === id); if (o) useLogs.getState().update(o.number, status); set((s) => ({ orders: s.orders.map((o) => o.id === id ? { ...o, status, paidAt: status === 'menunggu' ? Date.now() : o.paidAt } : o) })) },
   renew: (id) => set((s) => ({ orders: s.orders.map((o) => o.id === id ? { ...o, status: 'unpaid', expiresAt: Date.now() + 5 * 60_000 } : o) }))
-}), { name: 'restoku-orders' }))
+}), { name: 'DapurOnline-orders' }))

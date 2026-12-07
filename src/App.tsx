@@ -10,7 +10,7 @@ import AdminDashboard from './pages/AdminDashboard'
 import AdminLogs from './pages/AdminLogs'
 import ErrorBoundary from './components/shared/ErrorBoundary'
 import OrderSuccess from './pages/OrderSuccess'
-const KEY = 'restoku-intro-seen'
+const KEY = 'DapurOnline-intro-seen'
 export default function App() {
   const [showIntro, setShowIntro] = useState(() => sessionStorage.getItem(KEY) !== '1')
   const done = useCallback(() => { sessionStorage.setItem(KEY, '1'); setShowIntro(false) }, [])
