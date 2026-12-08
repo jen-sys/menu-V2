@@ -16,7 +16,7 @@ export default function AdminLogs() {
   const csv = () => {
     const esc = (v: string | number) => `"${String(v).replace(/"/g, '""')}"`
     const body = [['Waktu', 'No', 'Customer', 'Item', 'Total', 'Metode', 'Status'], ...rows.map((l) => [format(l.at, 'yyyy-MM-dd HH:mm:ss'), l.number, l.name, l.items, l.total, l.method, l.status])].map((r) => r.map(esc).join(',')).join('\n')
-    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([body], { type: 'text/csv' })); a.download = `DapurOnline-logs-${format(new Date(), 'yyyyMMdd')}.csv`; a.click()
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([body], { type: 'text/csv' })); a.download = `Restoku-logs-${format(new Date(), 'yyyyMMdd')}.csv`; a.click()
   }
   const inp = 'rounded-lg border border-gold-soft bg-white px-3 py-2 text-sm'
   return (

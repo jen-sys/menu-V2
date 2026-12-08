@@ -16,7 +16,7 @@ export default function Home() {
     <div>
       <header className="sticky top-0 z-30 border-b border-gold-soft bg-cream/90 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-          <div className="flex items-center gap-2"><img src="/logo.svg" alt="" className="h-9 w-9" /><span className="font-serif text-2xl text-burgundy">DapurOnline</span></div>
+          <div className="flex items-center gap-2"><img src="/logo.svg" alt="" className="h-9 w-9" /><span className="font-serif text-2xl text-burgundy">Restoku</span></div>
           <button id="cart-btn" aria-label="Buka keranjang" onClick={() => toggle(true)} className="relative rounded-full bg-burgundy p-3 text-gold-soft">
             <ShoppingBag size={20} />{count > 0 && <span className="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-gold text-xs font-bold text-charcoal">{count}</span>}
           </button>
@@ -29,7 +29,7 @@ export default function Home() {
             <p className="mt-5 max-w-md text-cream/75">Mie signature dan dimsum hangat, siap dinikmati di tempat atau dibawa pulang.</p>
             <a href="#menu" className="mt-8 inline-block rounded-full bg-gold px-7 py-3 font-semibold text-charcoal shadow-[0_0_24px_rgba(212,162,76,.4)]">Lihat menu</a>
           </div>
-          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=70" alt="Mie signature DapurOnline" onError={(e) => { e.currentTarget.style.display = 'none' }} className="aspect-[5/4] w-full rounded-[2rem] object-cover shadow-2xl ring-1 ring-gold/40" />
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=70" alt="Mie signature Restoku" onError={(e) => { e.currentTarget.style.display = 'none' }} className="aspect-[5/4] w-full rounded-[2rem] object-cover shadow-2xl ring-1 ring-gold/40" />
         </div>
       </section>
       <main id="menu" className="mx-auto max-w-6xl px-5 py-14">

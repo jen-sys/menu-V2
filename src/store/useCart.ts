@@ -20,7 +20,7 @@ export const useCart = create<CartState>()(persist((set) => ({
   setQty: (key, qty) => set((s) => ({ lines: qty <= 0 ? s.lines.filter((l) => l.key !== key) : s.lines.map((l) => l.key === key ? { ...l, qty } : l) })),
   clear: () => set({ lines: [] }),
   toggle: (open) => set((s) => ({ open: open ?? !s.open }))
-}), { name: 'DapurOnline-cart-v2', partialize: (s) => ({ lines: s.lines }) }))
+}), { name: 'RestokuOnline-cart-v2', partialize: (s) => ({ lines: s.lines }) }))
 export const TAX_RATE = 0.11
 export const selectTotals = (lines: CartLine[]) => {
   const subtotal = lines.reduce((a, l) => a + l.unit * l.qty, 0)

@@ -24,7 +24,7 @@ export default function QrisPayment({ order }: { order: Order }) {
       <h1 className="text-3xl text-burgundy">Pembayaran QRIS</h1>
       <p className="mt-1 text-sm text-ink/60">{order.number} · {order.name}</p>
       <div className={`relative mx-auto mt-6 w-fit rounded-2xl border border-gold p-4 ${expired ? 'opacity-30' : ''}`}>
-        <QRCodeSVG value={`DapurOnline-QRIS|${order.number}|${order.total}`} size={208} fgColor="#1A1A1A" bgColor="#ffffff" />
+        <QRCodeSVG value={`Restoku-QRIS|${order.number}|${order.total}`} size={208} fgColor="#1A1A1A" bgColor="#ffffff" />
       </div>
       <p className="mt-5 text-3xl font-semibold text-burgundy">{rupiah(order.total)}</p>
       {expired ? (<>
